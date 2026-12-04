@@ -1,7 +1,7 @@
 {
   "BTC": "T2",
   "ETH": "T1",
-  "SOL": "ESPERAR",
+  "SOL": "T1",
   "HYPE": "ESPERAR",
   "TAO": "T1",
   "LINK": "ESPERAR",
@@ -9,7 +9,7 @@
   "QNT": "ESPERAR",
   "RENDER": "T2",
   "NEAR": "ESPERAR",
-  "AVAX": "T1",
+  "AVAX": "T2",
   "ADA": "T2",
   "DOGE": "STOP"
 }
